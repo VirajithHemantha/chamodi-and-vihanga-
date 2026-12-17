@@ -5,7 +5,7 @@ export const GROOM_NAME = 'විහඟ';
 export const BRIDE_NAME = 'චමෝදි';
 export const GROOM_FULL_NAME = 'විහඟ සංකල්ප';
 export const BRIDE_FULL_NAME = 'චමෝදි නිසංසලා';
-export const GROOM_PARENTS = 'කිරිමාන්න මහතා සහ මහත්මිය';
+export const GROOM_PARENTS = 'තිරිමාන්න මහතා සහ මහත්මිය';
 export const BRIDE_PARENTS = 'රණසිංහ මහතා සහ මහත්මිය';
 /** How the couple is written on the site: bride first, as on the printed card ("චමෝදි හා විහඟ"). */
 export const COUPLE = `${BRIDE_NAME} & ${GROOM_NAME}`;

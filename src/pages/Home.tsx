@@ -45,7 +45,7 @@ export const Home: React.FC = () => {
       {/* Background Music */}
       <audio
         ref={audioRef}
-        src="/song.mp3"
+        src="/tumpota-namala.mp3"
         loop
       />
 
